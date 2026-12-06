@@ -1,0 +1,190 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" type="text/css" href="styles/index.css">
+
+    <title>Soundtrack & About | M.S Pro</title>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <a id="logo_link" href="index.html">
+            <img class="logo" src="images/logo.jpg" alt="Website Logo">
+        </a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="packages.html">Packages & Pricing</a>
+            <a href="soundtrack.html">Soundtrack & About</a>
+        </nav>
+    </header>
+
+
+    
+    <div class="para_1">
+
+        <h1>The Soundtrack Selector - 30-Second Audio Previews</h1>
+
+        <p class="audio_intro">
+            Listen to how we blend classical violin phrasing with cinematic studio backing tracks.
+        </p>
+
+        <section class="audio_list">
+
+            <!-- SONG 1 -->
+            <div class="song">
+                <div class="song_info">
+                    <h3>1. Wildest Dreams (Bridgerton Strings Style)</h3>
+                    <p class="description">Professional / Bridal Entrance - 0:30 Preview</p>
+                </div>
+
+                <audio class="preview" controls>
+                    <source src="songs/Shaken_Stirred_-_In_Your_Wildest_Dream_Instrumental_Instrumental_(mp3.pm).aac" type="audio/aac">
+                </audio>
+            </div>
+
+
+            <!-- SONG 2 -->
+            <div class="song">
+                <div class="song_info">
+                    <h3>2. Can't Help Falling in Love (Cinematic Violin)</h3>
+                    <p class="description">Ceremony Vows / Bridal Entrance - 0:30 Preview</p>
+                </div>
+
+                <audio class="preview" controls>
+                    <source src="songs/Elvis_Presley_-_Can_t_Help_Falling_In_Love_Instrumental_(mp3.pm).mp3" type="audio/mpeg">
+                </audio>
+            </div>
+
+
+            <!-- SONG 3 -->
+            <div class="song">
+                <div class="song_info">
+                    <h3>3. A Thousand Years (Lush Quartet Backing)</h3>
+                    <p class="description">Prelude / Processional - 0:30 Preview</p>
+                </div>
+
+                <audio class="preview" controls>
+                    <source src="songs/Melina_Carry_-_A_Thousand_Years_Instrumental_Instrumental_(mp3.pm).aac" type="audio/aac">
+                </audio>
+            </div>
+
+
+            <!-- SONG 4 -->
+            <div class="song">
+                <div class="song_info">
+                    <h3>4. Viva La Vida (Upbeat Recessional Arrangement)</h3>
+                    <p class="description">Recessional / Cocktail Hour - 0:30 Preview</p>
+                </div>
+
+                <audio class="preview" controls>
+                    <source src="songs/Coldplay_-_Viva_la_Vida_orchestra_cover_(mp3.pm).mp3" type="audio/mpeg">
+                </audio>
+            </div>
+
+        </section>
+    </div>
+
+
+    
+    <div class="para_2">
+
+        <div class="portrait">
+            <img src="images/rando_guy.jpg" alt="Matheus Proenca playing violin">
+        </div>
+
+        <div class="about_text">
+
+            <h2>Meet Matheus Proenca - Violinist & Audio Engineer</h2>
+
+            <p>
+                M.S Pro is run by Matheus Proenca. He is a classical and crossover violinist, arranger, and live sound engineer living in Rexburg, Idaho. He started M.S Pro after seeing too many couples having trouble with poor-quality microphones outside during their ceremony, wind ruining their wedding videos, and the high price of hiring four string players. Matheus provides world-class violin music with rock-solid sound engineering. He has years of classical violin training and technical knowledge of digital mixing. He personally engineers and plays at every wedding.
+            </p>
+
+            <ul>
+                <li>Classical Violinist & Studio Arranger</li>
+                <li>Live Sound Engineer (Wind-Free Videographer Feeds)</li>
+                <li>Serving Rexburg, Southeast Idaho, Jackson Hole & Salt Lake</li>
+            </ul>
+
+        </div>
+    </div>
+
+
+    
+    <div class="para_3">
+
+        <div class="videographer_text">
+
+            <h2>How Our Videographer Audio Feeds Work</h2>
+
+            <p>
+                Idaho and Wyoming are famous for having amazing mountain views. Unfortunately, there can be unpredictable winds. This causes the microphones on your camera to pick up wind noise and far-away noises from the crowd. Our self-contained mixer picks up the officiant's lapel mic, the couple's vows, and live violin. This provides a balanced stereo line-out for your videographer.
+            </p>
+
+        </div>
+
+        <div class="audio_image">
+            <img src="images/violin_and_signal_flow.jpg" alt="Violin and audio signal flow">
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>&copy; 2026 M.S Pro - Violin & Live Sound Solutions | Matheus Proenca</p>
+
+        <div class="links">
+            <nav>
+                <a href="index.html">Home |</a>
+                <a href="packages.html">Packages & Pricing |</a>
+                <a href="soundtrack.html">Soundtrack & About |</a>
+            </nav>
+        </div>
+
+        <div class="social">
+
+            <a href="https://instagram.com" target="_blank">
+                <img src="images/instagram_logo.png" alt="Instagram">
+            </a>
+
+            <a href="https://www.facebook.com" target="_blank">
+                <img src="images/facebook_Logo.png" alt="Facebook">
+            </a>
+
+            <a href="https://www.youtube.com" target="_blank">
+                <img src="images/youtube_logo.png" alt="YouTube">
+            </a>
+
+        </div>
+
+    </footer>
+
+
+    <!-- 30-SECOND AUDIO LIMIT -->
+    <script>
+        document.querySelectorAll(".preview").forEach(audio => {
+
+            audio.addEventListener("timeupdate", function() {
+
+                if (audio.currentTime >= 30) {
+                    audio.pause();
+                    audio.currentTime = 0;
+                }
+
+            });
+
+        });
+    </script>
+
+</body>
+</html>
